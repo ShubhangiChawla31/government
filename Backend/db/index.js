@@ -2,7 +2,7 @@ import mongoose from "mongoose";
 
 const connectDB = async () => {
     try {
-        console.log("ENV VALUE:", process.env.MONGODB_URI);  // 👈 YEH LINE ADD KARO
+        console.log("ENV VALUE:", process.env.MONGODB_URI);  
 
         const response = await mongoose.connect(process.env.MONGODB_URI);
 
